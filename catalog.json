@@ -41508,8 +41508,8 @@
       "type": "Feature",
       "synopsis": "Former pool hustler \"Fast Eddie\" Felson decides he wants to return to the game by taking a pupil. He meets talented but green Vincent Lauria and proposes a partnership. As they tour pool halls, Eddie teaches Vincent the tricks of scamming, but he eventually grows frustrated with Vincent's showboat antics, leading to an argument and a falling-out. Eddie takes up playing again and soon crosses paths with Vincent as an opponent.",
       "imdbLink": "https://www.imdb.com/title/tt0090863",
-      "condition": "Fair",
-      "status": "Checked Out",
+      "condition": "Good",
+      "status": "In Stock",
       "director": "Martin Scorsese",
       "writer": "Walter Tevis, Richard Price",
       "actors": "Paul Newman, Tom Cruise, Mary Elizabeth Mastrantonio",
@@ -145211,7 +145211,7 @@
       "synopsis": "The lives of two lovelorn spouses from separate marriages, a registered sex offender, and a disgraced ex-police officer intersect as they struggle to resist their vulnerabilities and temptations.",
       "imdbLink": "https://www.imdb.com/title/tt0404203",
       "condition": "Excellent",
-      "status": "Checked Out",
+      "status": "In Stock",
       "director": "Todd Field",
       "writer": "Todd Field, Tom Perrotta",
       "actors": "Kate Winslet, Jennifer Connelly, Patrick Wilson",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-05T03:49:17.599Z"
+  "last_updated": "2026-12-05T03:54:57.930Z"
 }
