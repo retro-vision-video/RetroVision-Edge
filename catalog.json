@@ -174831,8 +174831,8 @@
       "type": "Feature",
       "synopsis": "A man receives a mysterious e-mail appearing to be from his wife, who was murdered years earlier. As he frantically tries to find out whether she's alive, he finds himself being implicated in her death.",
       "imdbLink": "https://www.imdb.com/title/tt0362225",
-      "condition": "Mint",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Guillaume Canet",
       "writer": "Guillaume Canet, Harlan Coben, Philippe Lefebvre",
       "actors": "François Cluzet, Marie-Josée Croze, André Dussollier",
@@ -190297,8 +190297,8 @@
       "type": "Feature",
       "synopsis": "A fading actor best known for his portrayal of a popular superhero attempts to mount a comeback by appearing in a Broadway play. As opening night approaches, his attempts to become more altruistic, rebuild his career, and reconnect with friends and family prove more difficult than expected.",
       "imdbLink": "https://www.imdb.com/title/tt2562232",
-      "condition": "Mint",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Alejandro G. Iñárritu",
       "writer": "Alejandro G. Iñárritu, Nicolás Giacobone, Alexander Dinelaris",
       "actors": "Michael Keaton, Zach Galifianakis, Edward Norton",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-10T01:48:23.359Z"
+  "last_updated": "2026-12-10T01:53:27.655Z"
 }
