@@ -137591,8 +137591,8 @@
       "type": "Feature",
       "synopsis": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
       "imdbLink": "https://www.imdb.com/title/tt0170016",
-      "condition": "Mint",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Ron Howard",
       "writer": "Dr. Seuss, Jeffrey Price, Peter S. Seaman",
       "actors": "Jim Carrey, Taylor Momsen, Kelley",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-15T03:59:33.436Z"
+  "last_updated": "2026-12-15T04:04:52.074Z"
 }
