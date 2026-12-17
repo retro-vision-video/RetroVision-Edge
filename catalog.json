@@ -20380,8 +20380,8 @@
       "type": "Multi-Feature",
       "synopsis": "The Pit and the Pendulum (1961): In the sixteenth century, Francis Barnard travels to Spain to clarify the strange circumstances of his sister's death after she had married the son of a cruel Spanish Inquisitor.<br>The Abominable Dr. Phibes (1971): Doctor, scientist, organist, and biblical scholar Anton Phibes seeks revenge on the nine doctors he considers responsible for the death of his wife.",
       "imdbLink": "https://www.imdb.com/title/tt0055304/?ref_=fn_t_1",
-      "condition": "Unspecified",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Roger Corman",
       "writer": "Richard Matheson, Edgar Allan Poe",
       "actors": "Vincent Price, Barbara Steele, John Kerr",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-17T04:53:12.921Z"
+  "last_updated": "2026-12-17T04:54:23.525Z"
 }
