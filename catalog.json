@@ -118288,7 +118288,7 @@
       "synopsis": "Cab driver Max picks up a man who offers him $600 to drive him around. But the promise of easy money sours when Max realizes his fare is an assassin.",
       "imdbLink": "https://www.imdb.com/title/tt0369339",
       "condition": "Excellent",
-      "status": "Checked Out",
+      "status": "In Stock",
       "director": "Michael Mann",
       "writer": "Stuart Beattie",
       "actors": "Tom Cruise, Jamie Foxx, Jada Pinkett Smith",
@@ -159727,7 +159727,7 @@
       "synopsis": "Astronauts search for solutions to save a dying Earth by searching on Mars, only to have the mission go terribly awry.",
       "imdbLink": "https://www.imdb.com/title/tt0199753",
       "condition": "Excellent",
-      "status": "Checked Out",
+      "status": "In Stock",
       "director": "Antony Hoffman",
       "writer": "Chuck Pfarrer, Jonathan Lemkin",
       "actors": "Val Kilmer, Carrie-Anne Moss, Tom Sizemore",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-17T04:02:37.287Z"
+  "last_updated": "2026-12-17T04:47:17.950Z"
 }
