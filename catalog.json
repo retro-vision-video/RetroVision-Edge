@@ -67044,8 +67044,8 @@
       "type": "Feature",
       "synopsis": "American tourist Jesse and French student Celine meet by chance on the train from Budapest to Vienna. Sensing that they are developing a connection, Jesse asks Celine to spend the day with him in Vienna, and she agrees. So they pass the time before his scheduled flight the next morning together. How do two perfect strangers connect so intimately over the course of a single day? What is that special thing that bonds two people so strongly? As their bond turns to love, what will happen to them the next morning when Jesse flies away?",
       "imdbLink": "https://www.imdb.com/title/tt0112471/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_Before%20Sunrise",
-      "condition": "Unspecified",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Richard Linklater",
       "writer": "Richard Linklater, Kim Krizan",
       "actors": "Ethan Hawke, Julie Delpy, Andrea Eckert",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-20T04:51:51.570Z"
+  "last_updated": "2026-12-20T05:18:41.520Z"
 }
