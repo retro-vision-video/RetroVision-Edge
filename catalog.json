@@ -7479,8 +7479,8 @@
       "type": "Feature",
       "synopsis": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
       "imdbLink": "https://www.imdb.com/title/tt0039628",
-      "condition": "Mint",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "George Seaton",
       "writer": "George Seaton, Valentine Davies",
       "actors": "Edmund Gwenn, Maureen O'Hara, John Payne",
@@ -41167,7 +41167,7 @@
       "synopsis": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s.",
       "imdbLink": "https://www.imdb.com/title/tt0085334",
       "condition": "Excellent",
-      "status": "In Stock",
+      "status": "Checked Out",
       "director": "Bob Clark",
       "writer": "Jean Shepherd, Leigh Brown, Bob Clark",
       "actors": "Peter Billingsley, Melinda Dillon, Darren McGavin",
@@ -245577,5 +245577,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-23T21:51:31.267Z"
+  "last_updated": "2026-12-23T21:59:38.896Z"
 }
