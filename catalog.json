@@ -35086,8 +35086,8 @@
       "type": "Feature",
       "synopsis": "A gambler and a prostitute become business partners in a remote Old West mining town, and their enterprise thrives until a large corporation arrives on the scene.",
       "imdbLink": "https://www.imdb.com/title/tt0067411",
-      "condition": "Unspecified",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Robert Altman",
       "writer": "Edmund Naughton, Robert Altman, Brian McKay",
       "actors": "Warren Beatty, Julie Christie, Rene Auberjonois",
@@ -74283,8 +74283,8 @@
       "type": "Feature",
       "synopsis": "A foul-mouthed and bigoted boat salesman in rural South Carolina is targeted for ruthless and never-ending telephone terrorism by a mysterious man claiming to be his son...",
       "imdbLink": "https://www.imdb.com/title/tt0193837",
-      "condition": "Mint",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Andrew Shea",
       "writer": "Andrew Shea, David Steen, Jim Holmes",
       "actors": "Noble Willingham, Jim Holmes, David Steen",
@@ -251714,5 +251714,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-31T23:56:26.180Z"
+  "last_updated": "2026-12-31T23:57:02.144Z"
 }
