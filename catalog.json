@@ -35086,8 +35086,8 @@
       "type": "Feature",
       "synopsis": "A gambler and a prostitute become business partners in a remote Old West mining town, and their enterprise thrives until a large corporation arrives on the scene.",
       "imdbLink": "https://www.imdb.com/title/tt0067411",
-      "condition": "Excellent",
-      "status": "Checked Out",
+      "condition": "Unspecified",
+      "status": "In Stock",
       "director": "Robert Altman",
       "writer": "Edmund Naughton, Robert Altman, Brian McKay",
       "actors": "Warren Beatty, Julie Christie, Rene Auberjonois",
@@ -251714,5 +251714,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2026-12-31T23:56:11.814Z"
+  "last_updated": "2026-12-31T23:56:26.180Z"
 }
