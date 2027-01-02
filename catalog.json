@@ -248057,8 +248057,8 @@
       "type": "Feature",
       "synopsis": "A mythic and emotionally charged hero's journey, \"Dune\" tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence-a commodity capable of unlocking humanity's greatest potential-only those who can conquer their fear will survive.",
       "imdbLink": "https://www.imdb.com/title/tt1160419/?ref_=nv_sr_srsg_3_tt_7_nm_0_in_1_q_Dune",
-      "condition": "Unspecified",
-      "status": "In Stock",
+      "condition": "Excellent",
+      "status": "Checked Out",
       "director": "Denis Villeneuve",
       "writer": "Jon Spaihts, Denis Villeneuve, Eric Roth",
       "actors": "Timothée Chalamet, Rebecca Ferguson, Zendaya",
@@ -251714,5 +251714,5 @@
       "runtime": "242 min"
     }
   ],
-  "last_updated": "2027-01-02T00:49:18.040Z"
+  "last_updated": "2027-01-02T01:41:40.262Z"
 }
